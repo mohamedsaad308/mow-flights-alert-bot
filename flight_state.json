@@ -6,19 +6,19 @@
     "CAI|MOW": {
       "date": "2026-12-05",
       "misses": 0,
-      "price": 19094,
+      "price": 19093,
       "seen": "2026-12-01"
     },
     "HRG|LED": {
       "date": "2026-12-02",
-      "misses": 1,
+      "misses": 2,
       "price": 37601,
       "seen": "2026-12-01"
     },
     "HRG|MOW": {
-      "date": "2026-12-08",
-      "misses": 2,
-      "price": 27709,
+      "date": "2026-12-10",
+      "misses": 0,
+      "price": 27715,
       "seen": "2026-12-01"
     },
     "HRG|MSQ": {
@@ -29,62 +29,62 @@
     },
     "LED|HRG": {
       "date": "2026-12-05",
-      "misses": 1,
+      "misses": 0,
       "price": 8228,
       "seen": "2026-12-01"
     },
     "LED|SSH": {
       "date": "2026-12-09",
-      "misses": 1,
+      "misses": 0,
       "price": 9390,
       "seen": "2026-12-01"
     },
     "MOW|CAI": {
       "date": "2026-12-06",
       "misses": 0,
-      "price": 19099,
+      "price": 19082,
       "seen": "2026-12-01"
     },
     "MOW|HRG": {
       "date": "2026-12-03",
-      "misses": 1,
+      "misses": 2,
       "price": 7042,
       "seen": "2026-12-01"
     },
     "MOW|SSH": {
       "date": "2026-12-03",
-      "misses": 1,
+      "misses": 2,
       "price": 5634,
       "seen": "2026-12-01"
     },
     "MSQ|HRG": {
       "date": "2026-12-04",
-      "misses": 1,
+      "misses": 2,
       "price": 19016,
       "seen": "2026-12-01"
     },
     "MSQ|SSH": {
       "date": "2026-12-09",
-      "misses": 1,
+      "misses": 2,
       "price": 28250,
       "seen": "2026-12-01"
     },
     "SSH|LED": {
       "date": "2026-12-09",
-      "misses": 1,
-      "price": 43739,
+      "misses": 0,
+      "price": 43738,
       "seen": "2026-12-01"
     },
     "SSH|MOW": {
       "date": "2026-12-07",
       "misses": 0,
-      "price": 33214,
+      "price": 33213,
       "seen": "2026-12-01"
     },
     "SSH|MSQ": {
       "date": "2026-12-10",
-      "misses": 2,
-      "price": 35841,
+      "misses": 0,
+      "price": 36169,
       "seen": "2026-12-01"
     }
   },
