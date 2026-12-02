@@ -5,7 +5,7 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-07",
-      "misses": 0,
+      "misses": 1,
       "price": 19067,
       "seen": "2026-12-02"
     },
@@ -17,8 +17,8 @@
     },
     "HRG|MOW": {
       "date": "2026-12-11",
-      "misses": 2,
-      "price": 31037,
+      "misses": 0,
+      "price": 31041,
       "seen": "2026-12-02"
     },
     "HRG|MSQ": {
@@ -72,7 +72,7 @@
     "SSH|LED": {
       "date": "2026-12-11",
       "misses": 0,
-      "price": 41436,
+      "price": 41428,
       "seen": "2026-12-02"
     },
     "SSH|MOW": {
