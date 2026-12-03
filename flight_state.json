@@ -22,7 +22,7 @@
     "LED|HRG": {
       "date": "2026-12-05",
       "misses": 0,
-      "price": 6394,
+      "price": 6388,
       "seen": "2026-12-03"
     },
     "LED|SSH": {
@@ -33,7 +33,7 @@
     },
     "MOW|CAI": {
       "date": "2026-12-06",
-      "misses": 0,
+      "misses": 1,
       "price": 19033,
       "seen": "2026-12-03"
     },
@@ -46,7 +46,7 @@
     "MOW|SSH": {
       "date": "2026-12-03",
       "misses": 0,
-      "price": 5695,
+      "price": 5694,
       "seen": "2026-12-03"
     },
     "MSQ|HRG": {
@@ -64,13 +64,13 @@
     "SSH|LED": {
       "date": "2026-12-11",
       "misses": 0,
-      "price": 41489,
+      "price": 41448,
       "seen": "2026-12-03"
     },
     "SSH|MOW": {
       "date": "2026-12-09",
       "misses": 0,
-      "price": 33248,
+      "price": 33244,
       "seen": "2026-12-03"
     },
     "SSH|MSQ": {
