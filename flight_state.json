@@ -3,8 +3,8 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-06",
-      "misses": 2,
-      "price": 19107,
+      "misses": 0,
+      "price": 19117,
       "seen": "2026-12-05"
     },
     "HRG|LED": {
@@ -15,12 +15,12 @@
     },
     "HRG|MOW": {
       "date": "2026-12-13",
-      "misses": 0,
+      "misses": 1,
       "price": 28404,
       "seen": "2026-12-05"
     },
     "LED|HRG": {
-      "date": "2026-12-09",
+      "date": "2026-12-12",
       "misses": 0,
       "price": 9505,
       "seen": "2026-12-05"
