@@ -4,7 +4,7 @@
     "CAI|MOW": {
       "date": "2026-12-06",
       "misses": 0,
-      "price": 19117,
+      "price": 19107,
       "seen": "2026-12-05"
     },
     "HRG|LED": {
@@ -33,7 +33,7 @@
     },
     "MOW|CAI": {
       "date": "2026-12-06",
-      "misses": 1,
+      "misses": 2,
       "price": 19001,
       "seen": "2026-12-05"
     },
