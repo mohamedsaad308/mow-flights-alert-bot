@@ -3,7 +3,7 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-10",
-      "misses": 0,
+      "misses": 1,
       "price": 19105,
       "seen": "2026-12-06"
     },
@@ -63,7 +63,7 @@
     },
     "MSQ|SSH": {
       "date": "2026-12-12",
-      "misses": 0,
+      "misses": 1,
       "price": 19278,
       "seen": "2026-12-06"
     },
@@ -82,7 +82,7 @@
     "SSH|MSQ": {
       "date": "2026-12-10",
       "misses": 0,
-      "price": 39737,
+      "price": 37519,
       "seen": "2026-12-06"
     }
   },
