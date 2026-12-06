@@ -5,79 +5,85 @@
       "date": "2026-12-06",
       "misses": 0,
       "price": 19124,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "HRG|LED": {
       "date": "2026-12-12",
       "misses": 0,
       "price": 41301,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "HRG|MOW": {
       "date": "2026-12-13",
       "misses": 0,
       "price": 28404,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
+    },
+    "HRG|MSQ": {
+      "date": "2026-12-15",
+      "misses": 0,
+      "price": 35926,
+      "seen": "2026-12-06"
     },
     "LED|HRG": {
       "date": "2026-12-08",
       "misses": 0,
       "price": 8775,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "LED|SSH": {
       "date": "2026-12-09",
       "misses": 0,
       "price": 7128,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "MOW|CAI": {
       "date": "2026-12-06",
       "misses": 0,
       "price": 18997,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "MOW|HRG": {
       "date": "2026-12-07",
       "misses": 0,
       "price": 5950,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "MOW|SSH": {
       "date": "2026-12-07",
       "misses": 0,
       "price": 5308,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "MSQ|HRG": {
       "date": "2026-12-11",
       "misses": 0,
       "price": 19189,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "MSQ|SSH": {
       "date": "2026-12-09",
       "misses": 0,
       "price": 19378,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "SSH|LED": {
       "date": "2026-12-14",
       "misses": 0,
       "price": 34546,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "SSH|MOW": {
       "date": "2026-12-12",
       "misses": 0,
       "price": 28390,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     },
     "SSH|MSQ": {
       "date": "2026-12-10",
       "misses": 0,
       "price": 39791,
-      "seen": "2026-12-05"
+      "seen": "2026-12-06"
     }
   },
   "routes_with_fares": [
@@ -93,7 +99,8 @@
     "SSH|LED",
     "SSH|MOW",
     "SSH|MSQ",
-    "HRG|LED"
+    "HRG|LED",
+    "HRG|MSQ"
   ],
   "version": 4
 }
