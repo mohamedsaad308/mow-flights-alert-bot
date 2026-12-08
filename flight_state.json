@@ -4,85 +4,85 @@
     "CAI|MOW": {
       "date": "2026-12-10",
       "misses": 0,
-      "price": 21480,
+      "price": 21468,
       "seen": "2026-12-08"
     },
     "HRG|LED": {
       "date": "2026-12-16",
       "misses": 0,
-      "price": 37632,
+      "price": 37610,
       "seen": "2026-12-08"
     },
     "HRG|MOW": {
       "date": "2026-12-13",
       "misses": 0,
-      "price": 25633,
+      "price": 25618,
       "seen": "2026-12-08"
     },
     "HRG|MSQ": {
       "date": "2026-12-17",
       "misses": 0,
-      "price": 34998,
+      "price": 34978,
       "seen": "2026-12-08"
     },
     "LED|HRG": {
       "date": "2026-12-16",
       "misses": 0,
-      "price": 7590,
+      "price": 7585,
       "seen": "2026-12-08"
     },
     "LED|SSH": {
       "date": "2026-12-09",
       "misses": 0,
-      "price": 7280,
+      "price": 7276,
       "seen": "2026-12-08"
     },
     "MOW|CAI": {
       "date": "2026-12-11",
       "misses": 0,
-      "price": 19058,
+      "price": 19047,
       "seen": "2026-12-08"
     },
     "MOW|HRG": {
       "date": "2026-12-10",
       "misses": 0,
-      "price": 5692,
+      "price": 5689,
       "seen": "2026-12-08"
     },
     "MOW|SSH": {
       "date": "2026-12-10",
       "misses": 0,
-      "price": 5692,
+      "price": 5689,
       "seen": "2026-12-08"
     },
     "MSQ|HRG": {
-      "date": "2026-12-15",
+      "date": "2026-12-11",
       "misses": 0,
-      "price": 19284,
+      "price": 19267,
       "seen": "2026-12-08"
     },
     "MSQ|SSH": {
       "date": "2026-12-12",
       "misses": 0,
-      "price": 19178,
+      "price": 19167,
       "seen": "2026-12-08"
     },
     "SSH|LED": {
       "date": "2026-12-14",
       "misses": 0,
-      "price": 34550,
+      "price": 34530,
       "seen": "2026-12-08"
     },
     "SSH|MOW": {
       "date": "2026-12-14",
       "misses": 0,
-      "price": 22063,
+      "price": 22050,
       "seen": "2026-12-08"
     },
     "SSH|MSQ": {
       "date": "2026-12-10",
       "misses": 0,
-      "price": 37970,
+      "price": 37948,
       "seen": "2026-12-08"
     }
   },
