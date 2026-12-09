@@ -3,85 +3,85 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-14",
-      "misses": 2,
-      "price": 19174,
+      "misses": 0,
+      "price": 19407,
       "seen": "2026-12-09"
     },
     "HRG|LED": {
       "date": "2026-12-16",
-      "misses": 0,
+      "misses": 1,
       "price": 38764,
       "seen": "2026-12-09"
     },
     "HRG|MOW": {
       "date": "2026-12-18",
-      "misses": 0,
+      "misses": 1,
       "price": 24283,
       "seen": "2026-12-09"
     },
     "HRG|MSQ": {
       "date": "2026-12-17",
-      "misses": 0,
+      "misses": 1,
       "price": 27312,
       "seen": "2026-12-09"
     },
     "LED|HRG": {
       "date": "2026-12-12",
-      "misses": 0,
+      "misses": 1,
       "price": 7242,
       "seen": "2026-12-09"
     },
     "LED|SSH": {
       "date": "2026-12-14",
-      "misses": 0,
+      "misses": 1,
       "price": 9437,
       "seen": "2026-12-09"
     },
     "MOW|CAI": {
       "date": "2026-12-11",
-      "misses": 1,
+      "misses": 2,
       "price": 18979,
       "seen": "2026-12-09"
     },
     "MOW|HRG": {
       "date": "2026-12-12",
-      "misses": 0,
+      "misses": 1,
       "price": 7078,
       "seen": "2026-12-09"
     },
     "MOW|SSH": {
       "date": "2026-12-13",
-      "misses": 0,
+      "misses": 1,
       "price": 5662,
       "seen": "2026-12-09"
     },
     "MSQ|HRG": {
       "date": "2026-12-18",
-      "misses": 1,
+      "misses": 2,
       "price": 18771,
       "seen": "2026-12-09"
     },
     "MSQ|SSH": {
       "date": "2026-12-16",
-      "misses": 0,
+      "misses": 1,
       "price": 19294,
       "seen": "2026-12-09"
     },
     "SSH|LED": {
       "date": "2026-12-13",
-      "misses": 0,
+      "misses": 1,
       "price": 18667,
       "seen": "2026-12-09"
     },
     "SSH|MOW": {
       "date": "2026-12-12",
-      "misses": 0,
+      "misses": 1,
       "price": 23819,
       "seen": "2026-12-09"
     },
     "SSH|MSQ": {
       "date": "2026-12-17",
-      "misses": 0,
+      "misses": 1,
       "price": 39871,
       "seen": "2026-12-09"
     }
