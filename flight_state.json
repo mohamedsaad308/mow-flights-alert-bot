@@ -3,13 +3,13 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 19566,
       "seen": "2026-12-10"
     },
     "HRG|LED": {
       "date": "2026-12-19",
-      "misses": 1,
+      "misses": 2,
       "price": 35364,
       "seen": "2026-12-10"
     },
@@ -21,67 +21,67 @@
     },
     "HRG|MSQ": {
       "date": "2026-12-17",
-      "misses": 1,
+      "misses": 2,
       "price": 18707,
       "seen": "2026-12-10"
     },
     "LED|HRG": {
       "date": "2026-12-12",
-      "misses": 1,
+      "misses": 2,
       "price": 7079,
       "seen": "2026-12-10"
     },
     "LED|SSH": {
       "date": "2026-12-14",
       "misses": 0,
-      "price": 9438,
+      "price": 9435,
       "seen": "2026-12-10"
     },
     "MOW|CAI": {
-      "date": "2026-12-13",
-      "misses": 1,
-      "price": 19256,
+      "date": "2026-12-11",
+      "misses": 0,
+      "price": 19140,
       "seen": "2026-12-10"
     },
     "MOW|HRG": {
       "date": "2026-12-12",
-      "misses": 1,
+      "misses": 2,
       "price": 5663,
       "seen": "2026-12-10"
     },
     "MOW|SSH": {
       "date": "2026-12-13",
       "misses": 0,
-      "price": 5663,
+      "price": 5661,
       "seen": "2026-12-10"
     },
     "MSQ|HRG": {
       "date": "2026-12-18",
-      "misses": 1,
+      "misses": 2,
       "price": 19244,
       "seen": "2026-12-10"
     },
     "MSQ|SSH": {
       "date": "2026-12-12",
-      "misses": 1,
+      "misses": 2,
       "price": 19245,
       "seen": "2026-12-10"
     },
     "SSH|LED": {
       "date": "2026-12-14",
-      "misses": 1,
-      "price": 30136,
+      "misses": 0,
+      "price": 29376,
       "seen": "2026-12-10"
     },
     "SSH|MOW": {
       "date": "2026-12-16",
-      "misses": 2,
-      "price": 17651,
+      "misses": 0,
+      "price": 19526,
       "seen": "2026-12-10"
     },
     "SSH|MSQ": {
       "date": "2026-12-17",
-      "misses": 1,
+      "misses": 2,
       "price": 39404,
       "seen": "2026-12-10"
     }
