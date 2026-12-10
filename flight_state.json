@@ -39,7 +39,7 @@
     },
     "MOW|CAI": {
       "date": "2026-12-11",
-      "misses": 0,
+      "misses": 1,
       "price": 18981,
       "seen": "2026-12-10"
     },
@@ -75,8 +75,8 @@
     },
     "SSH|MOW": {
       "date": "2026-12-12",
-      "misses": 2,
-      "price": 23820,
+      "misses": 0,
+      "price": 23822,
       "seen": "2026-12-10"
     },
     "SSH|MSQ": {
