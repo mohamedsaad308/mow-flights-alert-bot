@@ -3,7 +3,7 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 19653,
       "seen": "2026-12-10"
     },
@@ -21,7 +21,7 @@
     },
     "HRG|MSQ": {
       "date": "2026-12-17",
-      "misses": 0,
+      "misses": 1,
       "price": 27100,
       "seen": "2026-12-10"
     },
@@ -39,7 +39,7 @@
     },
     "MOW|CAI": {
       "date": "2026-12-13",
-      "misses": 1,
+      "misses": 2,
       "price": 19306,
       "seen": "2026-12-10"
     },
@@ -63,20 +63,20 @@
     },
     "MSQ|SSH": {
       "date": "2026-12-12",
-      "misses": 1,
+      "misses": 2,
       "price": 18947,
       "seen": "2026-12-10"
     },
     "SSH|LED": {
       "date": "2026-12-13",
-      "misses": 0,
+      "misses": 1,
       "price": 14037,
       "seen": "2026-12-10"
     },
     "SSH|MOW": {
       "date": "2026-12-16",
       "misses": 0,
-      "price": 19877,
+      "price": 17674,
       "seen": "2026-12-10"
     },
     "SSH|MSQ": {
