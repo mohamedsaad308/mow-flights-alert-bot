@@ -5,26 +5,26 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 19121,
       "seen": "2026-12-11"
     },
     "HRG|LED": {
       "date": "2026-12-17",
       "misses": 0,
-      "price": 13906,
+      "price": 13905,
       "seen": "2026-12-11"
     },
     "HRG|MOW": {
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "misses": 0,
-      "price": 25618,
+      "price": 25613,
       "seen": "2026-12-11"
     },
     "HRG|MSQ": {
       "date": "2026-12-17",
       "misses": 0,
-      "price": 18791,
+      "price": 18790,
       "seen": "2026-12-11"
     },
     "LED|HRG": {
@@ -42,7 +42,7 @@
     "MOW|CAI": {
       "date": "2026-12-13",
       "misses": 0,
-      "price": 18963,
+      "price": 18962,
       "seen": "2026-12-11"
     },
     "MOW|HRG": {
@@ -66,7 +66,7 @@
     "MSQ|SSH": {
       "date": "2026-12-19",
       "misses": 0,
-      "price": 19382,
+      "price": 19381,
       "seen": "2026-12-11"
     },
     "SSH|LED": {
@@ -78,7 +78,7 @@
     "SSH|MOW": {
       "date": "2026-12-16",
       "misses": 0,
-      "price": 22092,
+      "price": 22091,
       "seen": "2026-12-11"
     },
     "SSH|MSQ": {
