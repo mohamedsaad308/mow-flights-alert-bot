@@ -6,19 +6,19 @@
     "CAI|MOW": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 12660,
+      "price": 12619,
       "seen": "2026-12-17"
     },
     "HRG|LED": {
       "date": "2026-12-22",
-      "misses": 1,
-      "price": 20310,
+      "misses": 0,
+      "price": 20244,
       "seen": "2026-12-17"
     },
     "HRG|MOW": {
       "date": "2026-12-25",
       "misses": 0,
-      "price": 16043,
+      "price": 15991,
       "seen": "2026-12-17"
     },
     "HRG|MSQ": {
@@ -30,61 +30,61 @@
     "LED|HRG": {
       "date": "2026-12-20",
       "misses": 0,
-      "price": 15053,
+      "price": 15004,
       "seen": "2026-12-17"
     },
     "LED|SSH": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 8990,
+      "price": 8960,
       "seen": "2026-12-17"
     },
     "MOW|CAI": {
       "date": "2026-12-20",
       "misses": 0,
-      "price": 19113,
+      "price": 19050,
       "seen": "2026-12-17"
     },
     "MOW|HRG": {
       "date": "2026-12-18",
-      "misses": 2,
-      "price": 8327,
+      "misses": 0,
+      "price": 8300,
       "seen": "2026-12-17"
     },
     "MOW|SSH": {
       "date": "2026-12-18",
       "misses": 0,
-      "price": 11404,
+      "price": 11366,
       "seen": "2026-12-17"
     },
     "MSQ|HRG": {
       "date": "2026-12-18",
       "misses": 0,
-      "price": 10898,
+      "price": 10862,
       "seen": "2026-12-17"
     },
     "MSQ|SSH": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 19293,
       "seen": "2026-12-17"
     },
     "SSH|LED": {
       "date": "2026-12-20",
-      "misses": 2,
-      "price": 11289,
+      "misses": 0,
+      "price": 11252,
       "seen": "2026-12-17"
     },
     "SSH|MOW": {
       "date": "2026-12-19",
-      "misses": 2,
-      "price": 14318,
+      "misses": 0,
+      "price": 14272,
       "seen": "2026-12-17"
     },
     "SSH|MSQ": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 14068,
+      "price": 14022,
       "seen": "2026-12-17"
     }
   },
