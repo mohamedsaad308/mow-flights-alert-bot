@@ -10,7 +10,7 @@
     "HRG|LED": {
       "date": "2026-12-22",
       "misses": 0,
-      "price": 20474,
+      "price": 20473,
       "seen": "2026-12-18"
     },
     "HRG|MOW": {
@@ -40,19 +40,19 @@
     "MOW|CAI": {
       "date": "2026-12-19",
       "misses": 0,
-      "price": 19083,
+      "price": 19082,
       "seen": "2026-12-18"
     },
     "MOW|HRG": {
       "date": "2026-12-23",
       "misses": 0,
-      "price": 10158,
+      "price": 10143,
       "seen": "2026-12-18"
     },
     "MOW|SSH": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 7234,
+      "price": 7233,
       "seen": "2026-12-18"
     },
     "MSQ|HRG": {
