@@ -4,19 +4,19 @@
     "CAI|MOW": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 12624,
+      "price": 12608,
       "seen": "2026-12-18"
     },
     "HRG|LED": {
       "date": "2026-12-22",
       "misses": 0,
-      "price": 20152,
+      "price": 14507,
       "seen": "2026-12-18"
     },
     "HRG|MOW": {
       "date": "2026-12-25",
       "misses": 0,
-      "price": 15419,
+      "price": 15409,
       "seen": "2026-12-18"
     },
     "HRG|MSQ": {
@@ -28,61 +28,61 @@
     "LED|HRG": {
       "date": "2026-12-20",
       "misses": 0,
-      "price": 14922,
+      "price": 14912,
       "seen": "2026-12-18"
     },
     "LED|SSH": {
       "date": "2026-12-23",
       "misses": 0,
-      "price": 12437,
+      "price": 12429,
       "seen": "2026-12-18"
     },
     "MOW|CAI": {
-      "date": "2026-12-22",
+      "date": "2026-12-19",
       "misses": 0,
-      "price": 19108,
+      "price": 19094,
       "seen": "2026-12-18"
     },
     "MOW|HRG": {
-      "date": "2026-12-23",
+      "date": "2026-12-22",
       "misses": 0,
-      "price": 10166,
+      "price": 9908,
       "seen": "2026-12-18"
     },
     "MOW|SSH": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 7250,
+      "price": 7245,
       "seen": "2026-12-18"
     },
     "MSQ|HRG": {
       "date": "2026-12-22",
       "misses": 0,
-      "price": 19375,
+      "price": 19362,
       "seen": "2026-12-18"
     },
     "MSQ|SSH": {
       "date": "2026-12-22",
       "misses": 0,
-      "price": 19429,
+      "price": 19416,
       "seen": "2026-12-18"
     },
     "SSH|LED": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 10770,
+      "price": 10763,
       "seen": "2026-12-18"
     },
     "SSH|MOW": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 8938,
       "seen": "2026-12-18"
     },
     "SSH|MSQ": {
       "date": "2026-12-21",
       "misses": 0,
-      "price": 13789,
+      "price": 13779,
       "seen": "2026-12-18"
     }
   },
