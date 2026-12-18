@@ -3,20 +3,20 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-21",
-      "misses": 1,
+      "misses": 2,
       "price": 12573,
       "seen": "2026-12-18"
     },
     "HRG|LED": {
       "date": "2026-12-24",
-      "misses": 2,
-      "price": 24250,
+      "misses": 0,
+      "price": 24327,
       "seen": "2026-12-18"
     },
     "HRG|MOW": {
-      "date": "2026-12-21",
-      "misses": 2,
-      "price": 13582,
+      "date": "2026-12-25",
+      "misses": 0,
+      "price": 14951,
       "seen": "2026-12-18"
     },
     "HRG|MSQ": {
@@ -27,26 +27,26 @@
     },
     "LED|HRG": {
       "date": "2026-12-20",
-      "misses": 1,
+      "misses": 2,
       "price": 11177,
       "seen": "2026-12-18"
     },
     "LED|SSH": {
       "date": "2026-12-23",
       "misses": 0,
-      "price": 13014,
+      "price": 12694,
       "seen": "2026-12-18"
     },
     "MOW|CAI": {
       "date": "2026-12-19",
-      "misses": 0,
+      "misses": 1,
       "price": 19109,
       "seen": "2026-12-18"
     },
     "MOW|HRG": {
       "date": "2026-12-22",
-      "misses": 2,
-      "price": 8516,
+      "misses": 0,
+      "price": 8543,
       "seen": "2026-12-18"
     },
     "MOW|SSH": {
@@ -57,31 +57,31 @@
     },
     "MSQ|HRG": {
       "date": "2026-12-22",
-      "misses": 0,
+      "misses": 1,
       "price": 19309,
       "seen": "2026-12-18"
     },
     "MSQ|SSH": {
-      "date": "2026-12-22",
-      "misses": 2,
-      "price": 19363,
+      "date": "2026-12-23",
+      "misses": 0,
+      "price": 19476,
       "seen": "2026-12-18"
     },
     "SSH|LED": {
       "date": "2026-12-20",
-      "misses": 2,
-      "price": 9048,
+      "misses": 0,
+      "price": 9077,
       "seen": "2026-12-18"
     },
     "SSH|MOW": {
       "date": "2026-12-26",
-      "misses": 2,
-      "price": 9550,
+      "misses": 0,
+      "price": 9580,
       "seen": "2026-12-18"
     },
     "SSH|MSQ": {
       "date": "2026-12-21",
-      "misses": 0,
+      "misses": 1,
       "price": 13742,
       "seen": "2026-12-18"
     }
