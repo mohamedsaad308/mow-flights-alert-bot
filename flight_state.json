@@ -9,14 +9,14 @@
     },
     "HRG|LED": {
       "date": "2026-12-24",
-      "misses": 0,
+      "misses": 1,
       "price": 24178,
       "seen": "2026-12-18"
     },
     "HRG|MOW": {
-      "date": "2026-12-25",
+      "date": "2026-12-23",
       "misses": 0,
-      "price": 14859,
+      "price": 8524,
       "seen": "2026-12-18"
     },
     "HRG|MSQ": {
