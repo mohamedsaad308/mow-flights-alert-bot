@@ -28,7 +28,7 @@
     "LED|HRG": {
       "date": "2026-12-20",
       "misses": 0,
-      "price": 7678,
+      "price": 7658,
       "seen": "2026-12-19"
     },
     "LED|SSH": {
@@ -69,7 +69,7 @@
     },
     "SSH|LED": {
       "date": "2026-12-21",
-      "misses": 1,
+      "misses": 2,
       "price": 10988,
       "seen": "2026-12-19"
     },
