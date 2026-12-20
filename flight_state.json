@@ -2,14 +2,14 @@
   "empty_since": {},
   "records": {
     "CAI|MOW": {
-      "date": "2026-12-21",
-      "misses": 2,
-      "price": 12617,
+      "date": "2026-12-29",
+      "misses": 0,
+      "price": 12735,
       "seen": "2026-12-20"
     },
     "HRG|LED": {
       "date": "2026-12-24",
-      "misses": 1,
+      "misses": 2,
       "price": 24288,
       "seen": "2026-12-20"
     },
@@ -21,68 +21,68 @@
     },
     "HRG|MSQ": {
       "date": "2026-12-27",
-      "misses": 1,
+      "misses": 2,
       "price": 19934,
       "seen": "2026-12-20"
     },
     "LED|HRG": {
       "date": "2026-12-22",
-      "misses": 1,
+      "misses": 2,
       "price": 23062,
       "seen": "2026-12-20"
     },
     "LED|SSH": {
       "date": "2026-12-23",
-      "misses": 0,
+      "misses": 1,
       "price": 32860,
       "seen": "2026-12-20"
     },
     "MOW|CAI": {
       "date": "2026-12-21",
-      "misses": 1,
+      "misses": 2,
       "price": 19014,
       "seen": "2026-12-20"
     },
     "MOW|HRG": {
       "date": "2026-12-24",
-      "misses": 1,
+      "misses": 2,
       "price": 11214,
       "seen": "2026-12-20"
     },
     "MOW|SSH": {
       "date": "2026-12-23",
       "misses": 0,
-      "price": 11314,
+      "price": 11294,
       "seen": "2026-12-20"
     },
     "MSQ|HRG": {
       "date": "2026-12-22",
-      "misses": 1,
+      "misses": 2,
       "price": 19551,
       "seen": "2026-12-20"
     },
     "MSQ|SSH": {
       "date": "2026-12-22",
-      "misses": 1,
-      "price": 11960,
+      "misses": 0,
+      "price": 11567,
       "seen": "2026-12-20"
     },
     "SSH|LED": {
       "date": "2026-12-21",
-      "misses": 1,
+      "misses": 2,
       "price": 11741,
       "seen": "2026-12-20"
     },
     "SSH|MOW": {
       "date": "2026-12-24",
-      "misses": 2,
+      "misses": 0,
       "price": 8411,
       "seen": "2026-12-20"
     },
     "SSH|MSQ": {
       "date": "2026-12-22",
-      "misses": 2,
-      "price": 10563,
+      "misses": 0,
+      "price": 10964,
       "seen": "2026-12-20"
     }
   },
