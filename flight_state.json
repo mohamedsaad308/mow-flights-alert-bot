@@ -4,85 +4,85 @@
     "CAI|MOW": {
       "date": "2026-12-30",
       "misses": 0,
-      "price": 12683,
+      "price": 12641,
       "seen": "2026-12-21"
     },
     "HRG|LED": {
       "date": "2026-12-24",
       "misses": 0,
-      "price": 23563,
+      "price": 23484,
       "seen": "2026-12-21"
     },
     "HRG|MOW": {
       "date": "2026-12-25",
-      "misses": 2,
-      "price": 12190,
+      "misses": 0,
+      "price": 12159,
       "seen": "2026-12-21"
     },
     "HRG|MSQ": {
       "date": "2026-12-27",
       "misses": 0,
-      "price": 19434,
+      "price": 19369,
       "seen": "2026-12-21"
     },
     "LED|HRG": {
       "date": "2026-12-22",
-      "misses": 1,
-      "price": 23141,
+      "misses": 0,
+      "price": 23083,
       "seen": "2026-12-21"
     },
     "LED|SSH": {
-      "date": "2026-12-26",
-      "misses": 1,
-      "price": 36318,
+      "date": "2026-12-23",
+      "misses": 0,
+      "price": 36241,
       "seen": "2026-12-21"
     },
     "MOW|CAI": {
       "date": "2026-12-22",
-      "misses": 1,
-      "price": 19079,
+      "misses": 0,
+      "price": 19031,
       "seen": "2026-12-21"
     },
     "MOW|HRG": {
       "date": "2026-12-22",
-      "misses": 2,
-      "price": 9587,
+      "misses": 0,
+      "price": 9563,
       "seen": "2026-12-21"
     },
     "MOW|SSH": {
       "date": "2026-12-24",
-      "misses": 1,
-      "price": 12363,
+      "misses": 0,
+      "price": 12333,
       "seen": "2026-12-21"
     },
     "MSQ|HRG": {
       "date": "2026-12-25",
       "misses": 0,
-      "price": 24883,
+      "price": 24799,
       "seen": "2026-12-21"
     },
     "MSQ|SSH": {
       "date": "2026-12-22",
       "misses": 0,
-      "price": 12450,
+      "price": 12413,
       "seen": "2026-12-21"
     },
     "SSH|LED": {
       "date": "2026-12-23",
-      "misses": 1,
-      "price": 6564,
+      "misses": 0,
+      "price": 6548,
       "seen": "2026-12-21"
     },
     "SSH|MOW": {
       "date": "2026-12-26",
-      "misses": 1,
-      "price": 7750,
+      "misses": 0,
+      "price": 7731,
       "seen": "2026-12-21"
     },
     "SSH|MSQ": {
       "date": "2026-12-28",
       "misses": 0,
-      "price": 21155,
+      "price": 21085,
       "seen": "2026-12-21"
     }
   },
