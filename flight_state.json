@@ -21,14 +21,14 @@
     },
     "HRG|MSQ": {
       "date": "2026-12-27",
-      "misses": 1,
+      "misses": 2,
       "price": 11609,
       "seen": "2026-12-25"
     },
     "LED|HRG": {
       "date": "2027-01-01",
       "misses": 0,
-      "price": 23251,
+      "price": 23211,
       "seen": "2026-12-25"
     },
     "LED|SSH": {
