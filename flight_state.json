@@ -51,13 +51,13 @@
     },
     "MOW|SSH": {
       "date": "2026-12-26",
-      "misses": 2,
-      "price": 17071,
+      "misses": 0,
+      "price": 18761,
       "seen": "2026-12-25"
     },
     "MSQ|HRG": {
       "date": "2026-12-27",
-      "misses": 1,
+      "misses": 2,
       "price": 12746,
       "seen": "2026-12-25"
     },
@@ -81,7 +81,7 @@
     },
     "SSH|MSQ": {
       "date": "2027-01-01",
-      "misses": 0,
+      "misses": 1,
       "price": 11153,
       "seen": "2026-12-25"
     }
