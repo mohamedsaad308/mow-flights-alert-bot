@@ -16,7 +16,7 @@
     "HRG|MOW": {
       "date": "2027-01-01",
       "misses": 0,
-      "price": 7729,
+      "price": 7727,
       "seen": "2026-12-25"
     },
     "HRG|MSQ": {
@@ -51,7 +51,7 @@
     },
     "MOW|SSH": {
       "date": "2026-12-26",
-      "misses": 1,
+      "misses": 2,
       "price": 18761,
       "seen": "2026-12-25"
     },
@@ -76,7 +76,7 @@
     "SSH|MOW": {
       "date": "2026-12-31",
       "misses": 0,
-      "price": 6183,
+      "price": 6182,
       "seen": "2026-12-25"
     },
     "SSH|MSQ": {
