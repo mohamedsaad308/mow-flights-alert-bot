@@ -3,85 +3,85 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-30",
-      "misses": 0,
+      "misses": 1,
       "price": 12584,
       "seen": "2026-12-27"
     },
     "HRG|LED": {
       "date": "2026-12-31",
-      "misses": 0,
+      "misses": 1,
       "price": 12510,
       "seen": "2026-12-27"
     },
     "HRG|MOW": {
       "date": "2027-01-01",
-      "misses": 0,
+      "misses": 1,
       "price": 6255,
       "seen": "2026-12-27"
     },
     "HRG|MSQ": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 21832,
       "seen": "2026-12-27"
     },
     "LED|HRG": {
       "date": "2027-01-04",
-      "misses": 0,
+      "misses": 1,
       "price": 20457,
       "seen": "2026-12-27"
     },
     "LED|SSH": {
       "date": "2027-01-04",
-      "misses": 0,
+      "misses": 1,
       "price": 26683,
       "seen": "2026-12-27"
     },
     "MOW|CAI": {
       "date": "2026-12-28",
-      "misses": 0,
+      "misses": 1,
       "price": 23479,
       "seen": "2026-12-27"
     },
     "MOW|HRG": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 17789,
       "seen": "2026-12-27"
     },
     "MOW|SSH": {
       "date": "2026-12-29",
-      "misses": 2,
-      "price": 20415,
+      "misses": 0,
+      "price": 20490,
       "seen": "2026-12-27"
     },
     "MSQ|HRG": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 14414,
       "seen": "2026-12-27"
     },
     "MSQ|SSH": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 13472,
       "seen": "2026-12-27"
     },
     "SSH|LED": {
       "date": "2026-12-31",
-      "misses": 0,
+      "misses": 1,
       "price": 8661,
       "seen": "2026-12-27"
     },
     "SSH|MOW": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 4447,
       "seen": "2026-12-27"
     },
     "SSH|MSQ": {
       "date": "2027-01-01",
-      "misses": 0,
+      "misses": 1,
       "price": 10586,
       "seen": "2026-12-27"
     }
