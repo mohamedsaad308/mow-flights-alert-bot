@@ -3,7 +3,7 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-27",
-      "misses": 0,
+      "misses": 1,
       "price": 12605,
       "seen": "2026-12-27"
     },
@@ -39,8 +39,8 @@
     },
     "MOW|CAI": {
       "date": "2026-12-28",
-      "misses": 2,
-      "price": 22030,
+      "misses": 0,
+      "price": 22040,
       "seen": "2026-12-27"
     },
     "MOW|HRG": {
