@@ -4,85 +4,85 @@
     "CAI|MOW": {
       "date": "2026-12-30",
       "misses": 0,
-      "price": 12634,
+      "price": 12625,
       "seen": "2026-12-28"
     },
     "HRG|LED": {
       "date": "2026-12-31",
-      "misses": 2,
-      "price": 6278,
+      "misses": 0,
+      "price": 6282,
       "seen": "2026-12-28"
     },
     "HRG|MOW": {
       "date": "2027-01-01",
       "misses": 0,
-      "price": 6127,
+      "price": 6125,
       "seen": "2026-12-28"
     },
     "HRG|MSQ": {
       "date": "2027-01-05",
       "misses": 0,
-      "price": 32975,
+      "price": 32965,
       "seen": "2026-12-28"
     },
     "LED|HRG": {
       "date": "2027-01-04",
       "misses": 0,
-      "price": 20539,
+      "price": 20533,
       "seen": "2026-12-28"
     },
     "LED|SSH": {
       "date": "2027-01-06",
-      "misses": 2,
-      "price": 15595,
+      "misses": 0,
+      "price": 15600,
       "seen": "2026-12-28"
     },
     "MOW|CAI": {
       "date": "2026-12-29",
       "misses": 0,
-      "price": 22038,
+      "price": 22031,
       "seen": "2026-12-28"
     },
     "MOW|HRG": {
       "date": "2027-01-05",
       "misses": 0,
-      "price": 17868,
+      "price": 17863,
       "seen": "2026-12-28"
     },
     "MOW|SSH": {
       "date": "2027-01-06",
       "misses": 0,
-      "price": 14938,
+      "price": 14908,
       "seen": "2026-12-28"
     },
     "MSQ|HRG": {
       "date": "2027-01-05",
-      "misses": 2,
-      "price": 31773,
+      "misses": 0,
+      "price": 31815,
       "seen": "2026-12-28"
     },
     "MSQ|SSH": {
       "date": "2027-01-06",
       "misses": 0,
-      "price": 19022,
+      "price": 19016,
       "seen": "2026-12-28"
     },
     "SSH|LED": {
       "date": "2026-12-31",
       "misses": 0,
-      "price": 6127,
+      "price": 6125,
       "seen": "2026-12-28"
     },
     "SSH|MOW": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 4604,
       "seen": "2026-12-28"
     },
     "SSH|MSQ": {
       "date": "2027-01-01",
       "misses": 0,
-      "price": 10700,
+      "price": 10696,
       "seen": "2026-12-28"
     }
   },
