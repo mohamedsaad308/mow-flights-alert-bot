@@ -4,7 +4,7 @@
     "CAI|MOW": {
       "date": "2026-12-30",
       "misses": 0,
-      "price": 12610,
+      "price": 12602,
       "seen": "2026-12-28"
     },
     "HRG|LED": {
@@ -28,7 +28,7 @@
     "LED|HRG": {
       "date": "2027-01-04",
       "misses": 0,
-      "price": 20514,
+      "price": 20488,
       "seen": "2026-12-28"
     },
     "LED|SSH": {
@@ -46,7 +46,7 @@
     "MOW|HRG": {
       "date": "2027-01-05",
       "misses": 0,
-      "price": 17827,
+      "price": 17816,
       "seen": "2026-12-28"
     },
     "MOW|SSH": {
