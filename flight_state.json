@@ -3,85 +3,85 @@
   "records": {
     "CAI|MOW": {
       "date": "2026-12-30",
-      "misses": 0,
+      "misses": 1,
       "price": 12524,
       "seen": "2026-12-28"
     },
     "HRG|LED": {
       "date": "2026-12-31",
-      "misses": 0,
+      "misses": 1,
       "price": 6223,
       "seen": "2026-12-28"
     },
     "HRG|MOW": {
       "date": "2027-01-01",
-      "misses": 0,
+      "misses": 1,
       "price": 6196,
       "seen": "2026-12-28"
     },
     "HRG|MSQ": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 32970,
       "seen": "2026-12-28"
     },
     "LED|HRG": {
       "date": "2027-01-04",
-      "misses": 0,
+      "misses": 1,
       "price": 20471,
       "seen": "2026-12-28"
     },
     "LED|SSH": {
       "date": "2027-01-06",
-      "misses": 1,
+      "misses": 2,
       "price": 15459,
       "seen": "2026-12-28"
     },
     "MOW|CAI": {
       "date": "2027-01-06",
-      "misses": 0,
+      "misses": 1,
       "price": 22583,
       "seen": "2026-12-28"
     },
     "MOW|HRG": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 17705,
       "seen": "2026-12-28"
     },
     "MOW|SSH": {
       "date": "2027-01-06",
-      "misses": 1,
+      "misses": 2,
       "price": 14812,
       "seen": "2026-12-28"
     },
     "MSQ|HRG": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 14339,
       "seen": "2026-12-28"
     },
     "MSQ|SSH": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 12328,
       "seen": "2026-12-28"
     },
     "SSH|LED": {
       "date": "2026-12-31",
-      "misses": 0,
+      "misses": 1,
       "price": 6196,
       "seen": "2026-12-28"
     },
     "SSH|MOW": {
       "date": "2026-12-29",
-      "misses": 0,
+      "misses": 1,
       "price": 4565,
       "seen": "2026-12-28"
     },
     "SSH|MSQ": {
       "date": "2027-01-01",
-      "misses": 0,
+      "misses": 1,
       "price": 10079,
       "seen": "2026-12-28"
     }
