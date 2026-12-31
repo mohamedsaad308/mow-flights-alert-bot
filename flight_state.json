@@ -2,15 +2,15 @@
   "empty_since": {},
   "records": {
     "CAI|MOW": {
-      "date": "2027-01-01",
-      "misses": 2,
-      "price": 13102,
-      "seen": "2026-12-30"
+      "date": "2027-01-02",
+      "misses": 0,
+      "price": 13235,
+      "seen": "2026-12-31"
     },
     "HRG|LED": {
       "date": "2027-01-03",
       "misses": 0,
-      "price": 9048,
+      "price": 9046,
       "seen": "2026-12-31"
     },
     "HRG|MOW": {
@@ -57,14 +57,14 @@
     },
     "MSQ|HRG": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 32120,
       "seen": "2026-12-31"
     },
     "MSQ|SSH": {
       "date": "2027-01-07",
       "misses": 0,
-      "price": 26885,
+      "price": 26883,
       "seen": "2026-12-31"
     },
     "SSH|LED": {
