@@ -57,14 +57,14 @@
     },
     "MSQ|HRG": {
       "date": "2027-01-05",
-      "misses": 1,
+      "misses": 2,
       "price": 32286,
       "seen": "2027-01-01"
     },
     "MSQ|SSH": {
       "date": "2027-01-07",
-      "misses": 2,
-      "price": 21105,
+      "misses": 0,
+      "price": 21128,
       "seen": "2027-01-01"
     },
     "SSH|LED": {
