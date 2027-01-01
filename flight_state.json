@@ -15,13 +15,13 @@
     },
     "HRG|MOW": {
       "date": "2027-01-02",
-      "misses": 1,
+      "misses": 0,
       "price": 4772,
       "seen": "2027-01-01"
     },
     "HRG|MSQ": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 23400,
       "seen": "2027-01-01"
     },
