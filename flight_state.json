@@ -3,7 +3,7 @@
   "records": {
     "CAI|MOW": {
       "date": "2027-01-05",
-      "misses": 0,
+      "misses": 1,
       "price": 23130,
       "seen": "2027-01-02"
     },
@@ -21,7 +21,7 @@
     },
     "HRG|MSQ": {
       "date": "2027-01-08",
-      "misses": 1,
+      "misses": 2,
       "price": 32346,
       "seen": "2027-01-02"
     },
@@ -69,7 +69,7 @@
     },
     "SSH|LED": {
       "date": "2027-01-03",
-      "misses": 0,
+      "misses": 1,
       "price": 8116,
       "seen": "2027-01-02"
     },
