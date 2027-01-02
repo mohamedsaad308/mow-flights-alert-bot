@@ -69,13 +69,13 @@
     },
     "SSH|LED": {
       "date": "2027-01-04",
-      "misses": 0,
+      "misses": 1,
       "price": 9503,
       "seen": "2027-01-02"
     },
     "SSH|MOW": {
       "date": "2027-01-03",
-      "misses": 1,
+      "misses": 2,
       "price": 9548,
       "seen": "2027-01-02"
     },
